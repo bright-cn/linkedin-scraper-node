@@ -1,4 +1,4 @@
 .env
 node_modules/
-amazon.json
+linkedin.json
 package-lock.json
