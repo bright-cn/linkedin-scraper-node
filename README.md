@@ -4,7 +4,7 @@
 
 使用 Node.js 和 JavaScript 将 LinkedIn 个人资料、公司、职位和帖子抓取为 JSON。无需登录 LinkedIn，无需浏览器。基于 [Bright Data LinkedIn 爬虫工具 API](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github&utm_medium=referral&utm_content=linkedin-scraper-node) 构建。新账户每月可获得 5,000 个免费额度。
 
-[![实时检查](https://github.com/bright-cn/linkedin-scraper-node/actions/workflows/live.yml/badge.svg)](https://github.com/bright-cn/linkedin-scraper-node/actions/workflows/live.yml) [![最后验证](https://img.shields.io/badge/last%20verified-11%20Nov%202026-brightgreen)](https://github.com/bright-cn/linkedin-scraper-node/actions/workflows/live.yml) <!-- verified: rewritten by the weekly run -->
+[![实时检查](https://github.com/bright-cn/linkedin-scraper-node/actions/workflows/live.yml/badge.svg)](https://github.com/bright-cn/linkedin-scraper-node/actions/workflows/live.yml) [![最后验证](https://img.shields.io/badge/last%20verified-30%20Nov%202026-brightgreen)](https://github.com/bright-cn/linkedin-scraper-node/actions/workflows/live.yml) <!-- verified: rewritten by the weekly run -->
 
 [快速开始](#如何使用-nodejs-抓取-linkedin-数据) · [无需登录](#无需登录即可抓取-linkedin) · [CLI](#批量-linkedin-个人资料爬虫-cli) · [端点](#抓取-linkedin-个人资料公司职位和帖子) · [数据](#linkedin-个人资料数据字段json) · [错误](#linkedin-爬虫错误) · [MCP 和 Claude Code](#linkedin-mcp-服务器和-claude-code-技能) · [免费额度](#这个-linkedin-爬虫工具免费吗) · [文档](https://docs.brightdata.com/products/scrapers/linkedin/introduction) · [支持](#支持)
 
@@ -104,7 +104,7 @@ Saved 2 of 2 profiles as JSON to linkedin.json
 也可以导入它而不是直接运行，以便为每份个人资料获取 `ok` 和 `error`，而不是原始行。`scrape` 不会因为一份错误的个人资料而拒绝；请先检查 `ok`，再读取 `profile`：
 
 ```javascript
-import { scrape } from "@brightdata/linkedin-scraper-node";
+import { scrape } from "@brightdata/linkedin-scraper";
 
 for (const outcome of await scrape(["satyanadella", "zz-not-a-real-profile-zz"])) {
   if (outcome.ok) {
